@@ -1,0 +1,15 @@
+arrange:
+    - index.md
+    - Administration
+    - MasterData
+    - Pricing
+    - MarketingAndSales
+    - CustomerService
+    - TransferOfProductsBetweenOrganizations
+    - Purchases
+    - Warehouse
+    - Mercury
+    - Planning
+    - FinancialResults
+    - MutualSettlements
+    - YardManagement

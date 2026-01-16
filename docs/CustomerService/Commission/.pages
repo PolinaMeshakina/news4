@@ -1,0 +1,9 @@
+title: Комиссионная торговля
+collapse: false
+arrange:
+    - Settings
+    - CommissionProcces
+    - SalesReport
+    - WriteOffReport
+    - Posting
+    - Reports

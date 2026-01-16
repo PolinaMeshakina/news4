@@ -1,0 +1,6 @@
+title: Корректировка накладных
+collapse: false
+arrange:
+    - ActOfDiscrepancies.md  
+    - AdjustingProductImplementations.md  
+    - RegistrationOfSurplusesOShortages.md  

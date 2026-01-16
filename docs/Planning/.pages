@@ -1,0 +1,7 @@
+title: Планирование
+collapse: false
+arrange:
+    - Settings
+    - SCP
+    - ProcessingReleasePlanning
+    - ApplicationsForProduction
